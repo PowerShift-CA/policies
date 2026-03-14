@@ -1,0 +1,27 @@
+title: Powershift Policies
+description: Powershift's Policy and Terms
+baseurl: "/policies"
+url: "https://powershift.github.io"
+
+theme: minima
+
+minima:
+  skin: classic
+
+author:
+  name: Powershift
+
+show_excerpts: true
+
+# Minima date format
+minima:
+  date_format: "%B %-d, %Y"
+
+# Navigation pages
+header_pages:
+  - index.md
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
